@@ -70,5 +70,66 @@
       "url": "https://impds.nic.in/",
       "note": "Official public distribution system information."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "ration-card-documents-family-updates-and-pds-service-guide",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "ration card office",
+      "title": "Ration Card Services: Documents, Family Changes and Fair-Price Shop Checks",
+      "description": "Understand common ration-card service steps, prepare documents, verify official state channels and check public distribution details before a visit.",
+      "intro": "A ration-card office listing can help you locate a possible service point, but it does not confirm that the office handles your state or request. Ration-card services are administered through state and local systems, so verify the official portal, documents and responsible office before travelling.",
+      "sections": [
+        {
+          "heading": "Identify the correct state service and office",
+          "body": "Ration-card rules, application forms and update procedures can differ by state or union territory. Start with the official state food and civil supplies portal or the National Food Security Act information source. Check whether your request is handled online, by a local office or through a fair-price shop.",
+          "points": [
+            "Use the state or UT portal linked to your ration-card records.",
+            "Confirm which office or service centre handles your request.",
+            "Check whether the task can be completed online before travelling."
+          ]
+        },
+        {
+          "heading": "Prepare records for an application or correction",
+          "body": "The required evidence depends on whether you are applying, correcting details, changing family members or updating an address. Read the current official checklist and submit only the requested documents. Keep copies and acknowledgement numbers, and avoid sharing sensitive identity details with unofficial agents.",
+          "points": [
+            "Check the current state document list for your exact request.",
+            "Keep application, reference and acknowledgement numbers.",
+            "Use official service channels and protect identity information."
+          ]
+        },
+        {
+          "heading": "Check ration-shop and grievance information",
+          "body": "Fair-price shop details, allocation and grievance routes may be shown on different state portals. Verify the shop assigned to the household and the current process for a complaint or record correction. Keep the transaction or complaint details and use official grievance channels when a record does not match.",
+          "points": [
+            "Confirm the mapped fair-price shop through the official portal.",
+            "Keep transaction details and complaint references.",
+            "Use the published state grievance process for unresolved issues."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can every ration-card office handle every state application?",
+          "a": "No. Services and jurisdiction are state-specific. Confirm the responsible office through the relevant official state portal."
+        },
+        {
+          "q": "What documents are required for a ration-card update?",
+          "a": "Requirements depend on the type of update and state rules. Use the current official checklist for your application."
+        },
+        {
+          "q": "Where can I check ration-card or PDS information?",
+          "a": "Use the official state food and civil supplies portal and the National Food Security Act information resources."
+        }
+      ],
+      "sources": [
+        {
+          "label": "National Food Security Portal",
+          "url": "https://nfsa.gov.in/",
+          "note": "Official National Food Security Act and public distribution information."
+        }
+      ]
+    }
   ]
 }
